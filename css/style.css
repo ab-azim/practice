@@ -1,24 +1,74 @@
-p {
-    color: blue;
-    background-color:papayawhip;
-    text-align: center;
-    font-style: italic; 
-    font-size: 50px;
+/* css box model */
+.one {
+    width: 200px;
+    
+    text-transform: uppercase;
+    text-align: justify;
+    color: white;
+    background-color: blue;
+    margin-top: 50px;
+    margin-left: 50px;
+    margin-bottom: 50px;
+    /* padding-top: 50px;
+    padding-left: 50px;
+    padding-right: 50px;
+    padding-bottom: 50px; */
+    border-color: purple;
+    border-width: 20px;
+    border-style: solid;
+    padding: 20px;
+    box-sizing: border-box;
+
 }
-.my {
-    color: pink;
-    background-color:#ffffff ;
+body {
+    margin: 0;
 }
-* {
-    color: blueviolet;
+.menu {
+    /* border: 3px solid #333333; */
+
 }
-a {
+.menu a {
     text-decoration: none;
+    color: blue;
+    text-transform: capitalize;
+    background-color: #7f8fa6;
+    padding: 15px25px;
 }
-.azim {
-    color: red;
+.servisas-full-area {
+    /* background-color: blueviolet; */
+    /* height: 50px; */
 }
-strong span {
-    color: yellow;
-    background-color: bisque;
+.servisas-full-area .contaner {
+    width: 960px;
+    /* height: 350px; */
+    background-color: yellow;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+.servisas-full-area .servis-item {
+    width: calc(100% /3);
+    height: 200px;
+    padding-left: 15px;
+    box-sizing: border-box;
+    
+
+
+} 
+.servisas-full-area .c-one {
+    background-color: #34ace0;
+
+}
+
+
+.servisas-full-area .c-tow {
+    background-color: #aaa69d;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.servisas-full-area .c-three {
+    background-color: #ff5252;
+
 }
