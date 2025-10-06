@@ -1,42 +1,110 @@
-.main {
-    background-color: aqua;
-    height: 500px;
-    /* display: flex; */
-    justify-content: center;
-    align-items: center;
-    /* position: relative;   */
-
+* {
+    margin: 0;
+    padding: 0;
 }
-.container-1 {
-    width: 50%;
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+.container {
+    width: 1000px;
+    margin: 0 auto;
+}
+       /* bannar */
+.bannar {
     background-color: pink;
+    /* height: 500px; */
+    padding: 50px 0;
+    background-image: url("../imagas/service-1.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+.azim {
+    width: 800px;
     height: 400px;
-    /* background-image: url("/images/blog-1.png"); */
-    /* background-repeat: no-repeat; */
-    /* background-size: cover; */
-    /* background-position: center; */
-    /* background: url("/images/blog-1.png") no-repeat center/cover; */
-    /* position: absolute; */
-    /* left: 200px; */
-    bottom: 0px;
-
-
+    border: 2px solid black;
+    position: relative;
+    overflow: hidden;
 }
-.box-1 {
-    height: 300px;
-    width: 300px;
-    background-color: aliceblue;
-    /* position: relative; */
-    /* position: absolute; */
-    /* right: 0; */
-    /* bottom: 0; */
-}
-.box-2 {
-    height: 200px;
-    width: 200px;
+.azim .box1 {
+    width: 100px;
+    height: 100px;
     background-color: brown;
-    border-radius: 50%;
     position: absolute;
-    right: 0;
-    bottom: 0;
+    top: 200px;
+    left: 50px;
+    z-index: -5;
 }
+
+.azim .box2 {
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    position: absolute;
+    /* top: -50px; */
+    /* left: 70px; */
+    /* z-index: 2; */
+    right: -50px;
+    top: -50px;
+    border-radius: 50%;
+    
+    
+
+}
+.azim a {
+    padding: 20px 30px;
+    border: 2px solid red;
+    display: inline-block;
+    margin-top: 30px;
+    margin-left: 30px;
+    border-radius: 5px;
+    /* background-color: red; */
+    /* transition-duration: 1s; */
+    /* transition-property: color backgroumd-color; */
+    /* transition-timing-function: linear; */
+    transition: all linear 1s;
+    font-size: 20px;
+    position: relative;
+    overflow: hidden;
+    
+    
+
+}
+.azim a:hover {
+    color: white;
+    background-color: red;
+
+}
+.azim a span {
+    height: 30px;
+    width: 30px;
+    background-color: greenyellow;
+    /* border-radius: 50%; */
+    display: inline-block;
+    position: absolute;
+    top: -30px;
+    right: -30px;
+    transition: all linear 1s;
+    z-index: -1;
+
+}
+.azim a:hover span {
+    height: 500px;
+    width: 500px;
+}
+.box3 {
+    height: 400px;
+    width: 400px;
+    background-color: aqua;
+    border-top-right-radius: 50px;
+} 
+ul{
+    margin: 100px 0;
+}
+ul li::before {
+    content: "#";
+}
+
