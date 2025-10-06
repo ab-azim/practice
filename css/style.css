@@ -1,74 +1,66 @@
-/* css box model */
-.one {
-    width: 200px;
-    
-    text-transform: uppercase;
-    text-align: justify;
-    color: white;
-    background-color: blue;
-    margin-top: 50px;
-    margin-left: 50px;
-    margin-bottom: 50px;
-    /* padding-top: 50px;
-    padding-left: 50px;
-    padding-right: 50px;
-    padding-bottom: 50px; */
-    border-color: purple;
-    border-width: 20px;
-    border-style: solid;
-    padding: 20px;
-    box-sizing: border-box;
-
-}
-body {
+* {
     margin: 0;
+    padding: 0;
 }
-.menu {
-    /* border: 3px solid #333333; */
-
-}
-.menu a {
+a {
     text-decoration: none;
-    color: blue;
-    text-transform: capitalize;
-    background-color: #7f8fa6;
-    padding: 15px25px;
 }
-.servisas-full-area {
-    /* background-color: blueviolet; */
-    /* height: 50px; */
+ul {
+    list-style: none;
 }
-.servisas-full-area .contaner {
-    width: 960px;
-    /* height: 350px; */
-    background-color: yellow;
-    margin-left: auto;
-    margin-right: auto;
+.menu-area ul {
     display: flex;
     flex-wrap: wrap;
-}
-.servisas-full-area .servis-item {
-    width: calc(100% /3);
-    height: 200px;
-    padding-left: 15px;
-    box-sizing: border-box;
     
+}
+.menu-area ul li a {
+    margin-right: 15px;
+    padding: 15px 20px;
+    display: inline-block;
+    background-color: aquamarine;
+}
+.servicis {
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+.servicis .servicis-item {
+    width: calc(33.33333% - 20px);
+    background-color: blueviolet;
+    margin-right: 20px;
+    padding: 20px;
+    box-sizing:border-box;
 
-
-} 
-.servisas-full-area .c-one {
-    background-color: #34ace0;
-
+    
+}
+.tecknology-area {
+    background-color: darkcyan;
+    padding: 120px 0;
+    margin: 120px 0;
+}
+.tecknology-area .contaner {
+    background-color: pink;
+    width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    /* justify-content: center; */
+    /* justify-content: space-around; */
+    justify-content: space-between; 
+}
+.tecknology-area .contaner .teck-item {
+    background-color: white;
+    width: calc((100% / 6 ) - 15px );
+    /* margin: 0 15px 15px 0; */
+    margin-bottom: 15px;
+    text-align:center; 
+    padding: 30px;
+    box-sizing: border-box;
+}
+.tecknology-area .contaner .teck-item span {
+    display: block;
 }
 
 
-.servisas-full-area .c-tow {
-    background-color: #aaa69d;
-    margin-left: auto;
-    margin-right: auto;
-
-}
-.servisas-full-area .c-three {
-    background-color: #ff5252;
-
-}
+    
