@@ -1,66 +1,42 @@
-* {
-    margin: 0;
-    padding: 0;
-}
-a {
-    text-decoration: none;
-}
-ul {
-    list-style: none;
-}
-.menu-area ul {
-    display: flex;
-    flex-wrap: wrap;
-    
-}
-.menu-area ul li a {
-    margin-right: 15px;
-    padding: 15px 20px;
-    display: inline-block;
-    background-color: aquamarine;
-}
-.servicis {
+.main {
     background-color: aqua;
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: 15px;
-}
-.servicis .servicis-item {
-    width: calc(33.33333% - 20px);
-    background-color: blueviolet;
-    margin-right: 20px;
-    padding: 20px;
-    box-sizing:border-box;
+    height: 500px;
+    /* display: flex; */
+    justify-content: center;
+    align-items: center;
+    /* position: relative;   */
 
-    
 }
-.tecknology-area {
-    background-color: darkcyan;
-    padding: 120px 0;
-    margin: 120px 0;
-}
-.tecknology-area .contaner {
+.container-1 {
+    width: 50%;
     background-color: pink;
-    width: 1200px;
-    margin: 0 auto;
-    display: flex;
-    flex-wrap: wrap;
-    /* justify-content: center; */
-    /* justify-content: space-around; */
-    justify-content: space-between; 
-}
-.tecknology-area .contaner .teck-item {
-    background-color: white;
-    width: calc((100% / 6 ) - 15px );
-    /* margin: 0 15px 15px 0; */
-    margin-bottom: 15px;
-    text-align:center; 
-    padding: 30px;
-    box-sizing: border-box;
-}
-.tecknology-area .contaner .teck-item span {
-    display: block;
-}
+    height: 400px;
+    /* background-image: url("/images/blog-1.png"); */
+    /* background-repeat: no-repeat; */
+    /* background-size: cover; */
+    /* background-position: center; */
+    /* background: url("/images/blog-1.png") no-repeat center/cover; */
+    /* position: absolute; */
+    /* left: 200px; */
+    bottom: 0px;
 
 
-    
+}
+.box-1 {
+    height: 300px;
+    width: 300px;
+    background-color: aliceblue;
+    /* position: relative; */
+    /* position: absolute; */
+    /* right: 0; */
+    /* bottom: 0; */
+}
+.box-2 {
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    border-radius: 50%;
+    position: absolute;
+    right: 0;
+    bottom: 0;
+}
