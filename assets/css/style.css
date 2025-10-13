@@ -9,99 +9,103 @@
  a {
     text-decoration: none;
  }
- 
- 
- 
- h1 {
-    font-size: 30px;
+
+ ::selection {
+   background-color: aliceblue;
+   color: pink;
+ }
+ nav ul {
+
+
+    .test ~ li {
+        color: aqua;
+    }   
+}
+
+input[type="file"]::file-selector-button {
+
+   color: brown;
+   background-color: blue;
+
+}
+/* 
+
+p::first-line {
+   font-size: 30px;
+   color: aqua; */
+}
+/* 
+div[class~="test"] {
+   width: 200px;
+   height: 200px;
+   background-color: blue;
+} */
+
+input[type="text"],
+input[type="email"] {
+
+   border-radius: 5px;
+
+}
+
+div[class^="col-lg"] {
+
+    width: 200px;
+   height: 200px;
+   background-color: blue;
+
+}
+
+input:disabled {
+   background-color: pink;
+   color: aliceblue;
+   font-weight: 900;
+   
+}
+.text {
+   text-align: center;
+}
+/* 
+input:focus {
+   border: 2px solid red;
+   outline: 0;
+}
+div:has(h1) {
+   background-color: brown;
+   text-align: center;
+   
+   
+}
+ */
+ div:not(.test-3) {
+   color: brown;
+ }
+ .cak {
+   display: flex;
+ span {
+   display: inline-block;
+     width: 20px;
+   height: 20px;
+   border: 2px solid blue;
+   border-radius: 4px;
+   margin-right: 5px;
+
    
  }
-
-
- .box {
-    margin-left: 100px;
-    margin-bottom: 100px;
-    
-    width: 50px;
-    height: 50px;
-    background-color: aqua;
-     transform: scale(2) rotate(45deg);
-     transform-origin: left top;
+ input {
+   display: none;
  }
 
- .test {
-    width: 70px;
-    height: 30px;
-    background-color: aquamarine;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0;
-
-
-
-    &:hover {
-        color: #fff;
-        opacity: 1;
-    }
+   input:checked + span {
+      background-color: pink;
+   }
  }
- .header {
-    background-color: aquamarine;
-    padding: 30px 15px;
-    margin-bottom: 100px;
-     > ul {
-        display: flex;
+ h5::after {
+   content: "#";
+   
 
+ }
 
-        li {
-            position: relative;
-
-            &:hover ul {
-                /* display: block; */
-                opacity: 1;
-                visibility: visible;
-            }
-        }
-        
-    
-    }
-
-  
-    
-    ul { 
-
-
-    
-    
-        
-    
-
-        li {
-            margin: 0 15px;
-            /* margin-left: auto; */
-
-
-            a {
-                display: block;
-                padding: 10px 20px;
-
-                &:hover {
-                    background-color: blue;
-                    color: #fff;
-                }
-            }
-        }
-    }
-    ul ul {
-        background-color: pink;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        transition: all ease 1s; 
-        /* display: none; */
-        width: 100%;
-        opacity: 0;
-        visibility: hidden;
-    }
-     
+ h5::before {
+   content: "*";
  }
