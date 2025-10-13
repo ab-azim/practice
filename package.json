@@ -1,5 +1,5 @@
 {
-  "name": "class-29",
+  "name": "class-27",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
+    "tailwind-scrollbar": "^4.0.2",
     "tailwindcss": "^4.1.11"
   }
 }
