@@ -1,318 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <title>yellow cafe</title>
-        <link rel="stylesheet" href="src/all.min.css" />
-        <link rel="stylesheet" href="src/style.css" />
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yellow Cafe</title>
+  <link rel="stylesheet" href="src/style.css">
 
-        <link rel="shortcut icon" href="public/images/faveicon.png" type="image/png" />
-    </head>
-    <body>
-        <!-- menu start -->
-        <div class="w-[235px] bg-white h-screen px-[20px] pt-[5px] fixed left-0 top-0" id="leftsidebar">
-           
-          
+  <link rel="shortcut icon" href="public/images/favicon.png" type="image/png">
+</head>
+<body>
+
+  <!-- Menu start -->
+  <div class="w-[235px] bg-white h-screen p-[20px] fixed left-0 top-0" id="leftSidebar">
+    
+  </div>
+  <!-- Menu end -->
+
+  <div class=" fixed left-[255px] top-0">
+    <!-- Header start -->
+     <div id="headerSection" class="w-[calc(100vw-255px)] flex justify-between items-center h-[70px] pr-[20px]">
+
+     </div>
+    <!-- Header end -->
+
+    <!-- Body start -->
+    <div class="flex">
+      <!-- Left-side start -->
+      <div class="w-[calc(100vw-555px)] overflow-y-scroll scrollbar-none h-[calc(100vh-70px)]">
+        <!-- Banner start -->
+        <div id="bannerSection" class="rounded-xl overflow-hidden">
+        
         </div>
-        <!-- menu end -->
+        <!-- Banner end -->
 
-        <div class="fixed left-[250px] pt-[5px]">
-            <!-- header start -->
-            <div class="w-[calc(100vw-250px)] flex justify-between items-center h-[50px] pr-[20px]">
-                <h1 class="text-[20px] font-[700]">Food Carts</h1>
-                <div class="flex h-[45px] bg-white rounded-full px-[25px]">
-                    <img src="public/images/serg.svg" alt="pick" class="w-[20px] mr-[7px]" />
-                    <input class="focus:outline-0" type="text" placeholder="Search your food here ..." />
-                </div>
+        <!-- Food category start -->
+       
+        <!-- Food category end -->
+         <div id="foodCategorySection"></div>
+        <!-- Food carts start -->
+          <div id="food"></div>
+        <!-- Food carts end -->
+      </div>
+
+      <!-- Left-side end -->
+
+      <!-- Right-side start -->
+      <div class="w-[260px] mx-[20px] bg-white rounded-[15px]">
+         <div class="flex flex-col justify-center h-full">
+            <div class="flex justify-center mb-1.5">
+              <img class="w-5" src="public/images/cry.svg" alt="cry">
+              <img class="w-5" src="public/images/cry.svg" alt="cry">
             </div>
-            <!-- heacder end -->
-            <!-- body start -->
+            <p id="my-p" class="text-body text-center">No order available in cart</p>
+         </div>
+      </div>
+      <!-- Right-side end -->
+      
+    </div>
+    <!-- Body end -->
+  </div>
 
-            <div class="flex mt-[10px] mr-[10px]">
-                <!-- left side start -->
-                <div class="w-[calc(100vw-575px)] overflow-y-scroll scrollbar-none h-[calc(100vh-70px)]">
-                    <!-- banner start -->
-                    <div>
-                        <img class="rounded-[12px]" src="public/images/banner 2.png" alt="pick" />
-                    </div>
-                    <!-- bannar end -->
-                    <!-- food catagory start -->
-                    <h2 class="mt-[10px] text-[16px] font-[500]">Explore Categories</h2>
-                    <div class="grid grid-cols-5 gap-4 mt-[10px]">
-                        <div class="food food-activ">
-                            <img src="public/images/f1.png" alt="pick" />
-                            <span>Burger</span>
-                        </div>
-                        <div class="food">
-                            <img src="public/images/f2.png" alt="pick" />
-                            <span>Pizza</span>
-                        </div>
-                        <div class="food">
-                            <img src="public/images/f3.png" alt="pick" />
-                            <span>Cold Drink</span>
-                        </div>
-                        <div class="food">
-                            <img src="public/images/f4.png" alt="pick" />
-                            <span>Juice</span>
-                        </div>
-                        <div class="food">
-                            <img src="public/images/f5.png" alt="pick" />
-                            <span>Tea</span>
-                        </div>
-                    </div>
+  <div id="modalsection"></div>
 
-                    <!-- food catagory end -->
-                    <!-- food item start -->
-                    <h2 class="mt-[10px] text-[16px] font-[500]">Foods & Drinks</h2>
-                    <div class="grid grid-cols-4 gap-4 mt-[10px]">
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- 222 -->
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
 
-                        <!-- 333 -->
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
 
-                        <!-- 444 -->
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
 
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="bg-white rounded-[8px]">
-                            <div class="relative">
-                                <img class="cursor-pointer" src="public/images/food-1.png" alt="pick" />
-                                <img class="absolute top-[6px] right-[4px] cursor-pointer" src="public/images/love-2.svg" alt="pick" />
-                            </div>
-                            <div class="p-[10px]">
-                                <div class="flex justify-between items-center">
-                                    <div>
-                                        <h5 class="text-[10px] font-[400] text-body mb-[7px]">Burger Name</h5>
-                                        <strong>$ 250.00</strong>
-                                    </div>
-                                    <div class="bg-custom rounded-[3px] p-1">
-                                        <img class="cursor-pointer" src="public/images/plus.svg" alt="pick" />
-                                    </div>
-                                </div>
-                                <div class="flex mt-[8px]">
-                                    <div class="flex">
-                                        <i class="fas fa-star text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">4.8</span>
-                                    </div>
-                                    <div class="flex ml-[15px]">
-                                        <i class="fas fa-clock text-custom"></i>
-                                        <span class="text-[10px] ml-[5px] text-body">25 - 30 mins</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- food item end -->
-                    <!-- left side end -->
-                </div>
-
-                <!-- right siden start -->
-
-                <div class="bg-white w-[300px] ml-[15px] rounded-r-[15px] rounded-l-[15px]">
-
-                    <div class="flex flex-col justify-center h-full">
-                        <div class="flex justify-center mb-[10px]">
-                            <img class="mr-[6px]" src="public/images/cring.svg" alt="pick">
-                            <img src="public/images/cring.svg" alt="pick">
-                        </div>
-                            <p class="text-center text-body">No order available in cart</p>
-                        
-                      
-                    </div>
-
-                </div>
-                <!-- right side end -->
-            </div>
-            <!-- body end -->
-        </div>
-
-        <script type="module" src="src/main.js"></script> 
-    </body>
+  <script type="module" src="src/main.js"></script>
+</body>
 </html>

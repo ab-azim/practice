@@ -1,94 +1,77 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-
 @import "tailwindcss";
-
 @plugin 'tailwind-scrollbar';
 
-
 @theme {
-    --color-custom: #F8B602;
+    --color-primary: #F8B602;
     --color-body: #9A999A;
 }
 
+/* Common CSS */
 @layer base {
     body {
-        background-color:  #F2F2F2;
-        font-family: "Inter", sans-serif;
+        @apply bg-[#F2F2F2] font-["Inter"] font-[400] text-[14px];
     }
-
 }
 
+/* Custom Component */
 @layer components {
-    .btn-primary {
-
-         /* @apply  bg-amber-700 text-white rounded-2xl p-3 inline-block; */
-
-
-        background-color: aqua;
-        color: pink;
-        border-radius: 8px;
-        padding: 15px 25px;
-        display: inline-block;
-        margin-left: 15px;
-        margin-top: 15px;
-
-        &:hover {
-            background-color: blue;
-            color: red;
-        }
-     
+    .btn-custom {
+        @apply p-3 bg-amber-600 rounded-2xl text-white uppercase inline-block
     }
+
     .menu-li {
-        @apply  flex px-[12px] py-[12px] hover:bg-custom rounded-[7px];
+        @apply px-[10px] py-[8px] flex hover:bg-amber-100 rounded-[6px] duration-300 ease-in-out;
 
         svg {
             @apply fill-body;
         }
 
         span {
-            @apply ml-[8px] text-body;
+            @apply block pl-[10px] text-body;
         }
     }
 
-    .menu-li-activ {
-        @apply bg-custom flex px-[12px] py-[12px] rounded-[7px] mb-[10px];
+    .menu-li-active {
+        @apply flex bg-primary px-[10px] py-[8px] rounded-[6px];
 
         svg {
             @apply fill-white;
         }
 
         span {
-            @apply ml-[8px] text-white
+            @apply block pl-[10px] text-white;
         }
     }
-    .food {
-        @apply bg-white rounded-xl p-3 flex items-center justify-center flex-col cursor-pointer;
+
+    .food-category {
+        @apply bg-white rounded-xl p-3 flex flex-col justify-center items-center cursor-pointer;
 
         img {
             @apply w-[56px];
         }
 
         span {
-            @apply text-[16px] font-[500] pt-1.5 block;
+            @apply text-[16px] font-[500] block pt-1.5;
         }
     }
 
-    .food-activ {
+    .food-category-active {
         @apply border-2 border-amber-300;
 
         span {
-            @apply text-custom;
+            @apply text-primary;
         }
     }
+
 }
 
+/* Custom helper class */
 @layer utilities {
-    .azim {
-        text-decoration: underline;
-        font-style: italic;
+    .center-box {
+        @apply flex justify-center items-center;
     }
 }
 
 
-  
