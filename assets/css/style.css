@@ -195,9 +195,9 @@ h4 {
         /* discover end */
 
 .discover {
-    margin-bottom: 100px;
+    /* margin-bottom: 70px; */
     background-color: #F5F9FF;
-    padding: 50px 0;
+    padding: 60px 0;
 
     .container-10 {
         width: 940px;
@@ -322,8 +322,233 @@ h4 {
 }
 .last-btn {
     margin-top: 35px;
-    
 }
 }
+
+        /* investor start */
+.investor {
+    padding: 60px 0;
+    .top-content {
+        max-width: 505px;  
+        margin: 0 auto;
+        h2 {
+            font-size: 36px;
+            font-weight: var(--font-bold);
+            color: var(--tital-cilor);
+            margin-bottom: 15px;
+            span {
+                color: var(--primary-color);
+                display: block;
+            }
+        }
+        p {
+            font-size: 16px;
+            font-weight: var(--font-normal);
+            color: var(--body-color);
+            line-height: 26px;
+        }
+
+    }
+    .i-item-container {
+        max-width: 940px;
+        margin: 0 auto;
+        margin-top: 40px;
+        .two {
+            margin-top: 30px;
+        }
+        .i-item {
+            width: calc((100% / 4) - 100px / 4);
+        }
+
+        .image {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto;
+            border-radius: 50%;
+            box-shadow: 0 0 0px 10px #F5F9FF;
+            margin-bottom: 30px;
+        }
+        .i-content {
+            h5 {
+                font-size: 20px;
+                font-weight: var(--font-bold);
+                color: var(--tital-cilor);
+                margin-bottom: 15px;
+            }
+            p {
+                font-size: 14px;
+                font-weight: var(--font-normal);
+                line-height: 24px;
+                color: var(--body-color);
+
+
+            }
+        }
+    }
+    .vai-tamim {
+        
+            margin-top: 40px;
+       .btn-2 {
+        background-color: #FFFFFF;
+        color: var(--primary-color);
+        border: 1px solid #D1DCF4;
+        margin-left: 15px;
+
+        &:hover {
+            background-color: var(--primary-color);
+            color: #FFFFFF;
+            border: none;
+        }
+       } 
+    }
+}
+
+
+
+
+        /* investor end */
+
+        /* costomar start */
+.costomar {
+    background-color: #F5F9FF;
+    padding: 60px 0;
+    h2 {
+        font-size: 36px;
+        font-weight: var(--font-bold);
+        color: var(--tital-cilor);
+
+        span {
+            color: var(--primary-color);
+        }
+    }
+    .i-item-container{
+        max-width: 940px;
+        margin: 0 auto;
+        gap: 40px;
+        .i-item {
+            max-width: calc((100% / 2) - 40px / 2);
+            background-color: #FFFFFF;
+            border-radius: 10px;
+            padding: 25px 25px 0px 20px;
+            margin-top: 35px;
+
+            .star {
+                margin-bottom: 15px;
+                i {
+                    color: gold;
+                }
+            }
+            p {
+                font-size: 16px;
+                max-width: 430px;
+                line-height: 26px;
+                margin-bottom: 15px;
+            }
+            .profile {
+                gap: 14px;
+
+                .image {
+                    max-width: 50px;
+
+                    img {
+                        width: 100%;
+                    }
+                }
+
+                h6 {
+                    font-size: 16px;
+                    font-weight: var(--font-bold);
+                    color: var(--tital-cilor);
+                    margin-bottom: 3px;
+                }
+                span {
+                    font-size: 12px;
+                    font-weight: var(--font-normal);
+                    color: var(--body-color);
+                }
+            }
+            .quot {
+                color: #F5F9FF;
+                font-size: 120px;
+            }
+        }
+    }
+    .last-btn {
+        margin-top: 35px;
+    }
+}
+        /* costomar end */
+
+        /* have start */
+.have {
+    padding: 60px 0;
+
+    .top-content {
+        max-width: 650px;
+        margin: 0 auto;
+        h2 {
+            font-size: 36px;
+            font-weight: var(--font-bold);
+            color: var(--tital-cilor);
+            margin-bottom: 20px;
+
+            span {
+                color: var(--primary-color);
+                display: block;
+            }
+        }
+        p {
+            font-size: 16px;
+            line-height: 26px;
+            color: var(--body-color);
+            margin-bottom: 40px;
+        }
+    }
+    .i-item-container {
+        gap: 20px;
+        max-width: 940px;
+        margin: 0 auto;
+        .i-item {
+            width: calc((100% / 4) - 80px / 4);
+            background-color: #FFFFFF;
+            border: 1px solid #E4EDFF;
+            border-radius: 8px;
+            padding: 25px 15px 0px 15px;
+            height: 220px;
+            width: 220px;
+            box-shadow: 0 0 15px 7px #F5F9FF;
+
+
+            .image {
+                max-width: 60px;
+                margin: 0 auto;
+                margin-bottom: 22px;
+
+                img {
+                    width: 100%;
+                }
+                
+                
+                
+            }
+            h5 {
+                font-size: 18px;
+                font-weight: var(--font-bold);
+                color: var(--tital-cilor);
+                margin-bottom: 18px;
+            }
+            p {
+                font-size: 14px;
+                line-height: 20px;
+                font-weight: var(--font-normal);
+                color: var(--body-color);
+
+            }
+            
+
+        }
+    }
+}
+        /* have end */
 
 
