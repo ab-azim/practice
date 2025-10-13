@@ -1,0 +1,106 @@
+@font-face {
+    font-family: "lato-reg";
+    src: url(../font/Lato-Regular.ttf);
+}
+@font-face {
+    font-family: "lato-bold";
+    src: url(../font/Lato-Bold.ttf);
+}
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+ul{
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+body {
+    font-family: lato-reg;
+}
+.shikkha {
+    /* font-family: 'lato-reg'; */
+}
+
+
+.azim {
+    /* font-family: "lato-bold"; */
+}
+.container {
+    width: 960px;
+    border: 1px solid black;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    margin-top: 40px;
+    box-sizing: border-box;
+}
+.container .box {
+    height: 200px;
+    width: calc((100% / 4) - (40px / 4));
+    border-radius: 8px;
+    text-align: center;
+    font-size: 26px;
+}
+.container .box:first-child {
+    background-color: #636e72;
+}
+.container .box:nth-child(2) {
+    background-color: #74b9ff;
+}
+.container .box:nth-child(3) {
+    background-color: #00b894;
+}
+.container .box:nth-child(4) {
+    background-color: #e84393;
+}
+
+@media (max-width: 992px) {
+    .container {
+        width: 720px;
+    }
+    .container .box {
+        width: calc((100% / 2) - (20px / 2));
+    }
+    .container .box img {
+        width: 100%;
+    }
+    
+    .container .box:nth-child(4) {
+        margin-top: 10px;
+    
+    }
+     .container .box:nth-child(3) {
+
+        margin-top: 10px;
+
+
+    }
+    
+}
+@media (max-width: 768px) {
+    .container {
+        width: 540px;
+    }
+    .container .box {
+        font-size: 16px;
+    }
+    
+}
+@media (max-width: 576px) {
+    .container {
+
+        width: 100%;
+        margin: 15px 0;
+    }
+    .container .box {
+
+        width: 100%;
+    }
+    
+}
