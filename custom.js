@@ -1,90 +1,186 @@
-let arr = [1,2,5,6,7,8,9,3];
-
-let arr2 = new Array('miraz');
 
 
+// // // condaisonal oparator 
+
+// // /* >
+
+// // /* <
+
+// // /* ==
+
+// // /* >=
+
+// // /* <=
+
+// // /* !=
+
+// // /* &&
+
+// // /* ===
+
+// // /* ||
+
+// // // end
+
+
+// // console.log(7 >= 7);
+
+// // console.log(12 !== 12);
+
+
+// // let a = 23;
+
+// // let b = 45;
+// // if(a > b){
+// //     console.log("a is bigger then b");
+    
+// // }
+
+// // else {
+// //     console.log("b is smaller then a");
+    
+// // }
+
+
+// let d = 18;
+// let isMarried = true;
+// let isSun = true;
+
+// if(d >= 18) {
+//     console.log("tumi boro hoya gaso");
+
+//     if(isMarried == true){
+
+//         console.log('married');
+
+//     if(isSun == false){
+//         console.log("he have a sun");
+        
+//     }
+
+//     else {
+//         console.log("he don't have a sun");
+        
+//     }
+    
+ 
+//     }
+  
+//     else {
+//         console.log('unmarried');
+        
+//     }  
+   
+// }
+
+// else {
+//     console.log("soto");
+    
+// }
+
+
+// let b = 1200;
+
+// function discount() {
+//     if(b > 5000) {
+ 
+//     let discount = b * 30 / 100;
+
+//     let pament = b - discount;
+
+//     return pament;
+    
+
+// }
+
+// else if(b > 3000){
+//     let discount = b * 15 / 100;
+
+//     let pament = b - discount;
+
+//     return pament;
+
+// }
+
+// else if(b > 1000) {
+//     let discount = b * 10 / 100;
+
+//     let pament = b - discount;
+
+//      return pament;
+
+// }
+
+// else {
+//     console.log('tumi vodai');
+    
+// }
+
+
+// }
+
+// console.log(discount());
 
 
 
-// let emptyarr = (5).fill(5);
-// console.log(emptyarr);
 
-let empty5arr = new Array(5).fill(3);
-
-console.log(empty5arr);
+let a = 12 > 13 ? 'it is big' : 'it is no big';
 
 
-arr.push(100);
-arr.pop()
+// // console.log(a);
 
-arr.unshift("bidda")
+// let isUser = false;
 
-arr.shift()
+// if(isUser == true) {
 
+//     console.log('he is user'); 
+    
+// }
 
+// else {
 
-
-
-let arr3 = arr.slice(1,5);
-
-// arr.splice(1,3,200,300,400);
-
-
-let arr4 = 'abdul' + ' ' + 'azim';
-
-let arr5 = 1234545;
-
-let arr6 = arr.concat(arr4,arr5,"nakib") 
+//     console.log('he is not user');
+    
+// }
 
 
 
+let way = 'This is a car'
 
-console.log(arr[7]); 
+// let aa = [1,2,3,]
 
+// aa[2] = 50;
 
-
-let arr9 = ['my','is']
-
-
-let arrjoi = arr9.join( " ",'name', " ")
-
-
-console.log(arrjoi);
-
-
-console.log(arr.includes('azim'));
-
-
-
-let Arr12 = ['ziya', 'dipu','minul','rakhi'];
-
-
-console.log(Arr12.sort());
-
-
-console.log(arr.sort((a,b) => a-b));
-
-
-console.log(Arr12.reverse());
-
-
-
-let lastarr = [1,2,3,4,5,]
-
-
-console.log(lastarr[lastarr.length - 1]);
+// console.log(aa);
 
 
 
 
 
+// console.log(way.toUpperCase());
+// console.log(h);
 
 
 
 
+let y = 'math'
+
+let z = ' Math'
+
+// console.log(z);
+
+// console.log(y);
 
 
+if(y.toLowerCase() == z.toLowerCase().trim()) {
+    console.log('mai parbo');
+    
+}
 
+else {
+    console.log('ami par bo na');
+    
+}
 
 
 
