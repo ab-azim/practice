@@ -1,179 +1,175 @@
-// let output = 10;
-
-// output += 10;
-
-// console.log(output);
-
-
-// let years = 18;
-
-// // if(years == 18) {
-
-// //     console.log("tumi boro hoya gaso!!");
-    
-
-// // }
-
-// // else { 
-
-// // console.log("tumi akhono soto!!")
-
-// // // }
-// // let check = 10;
-// // if(check === 10) {
-// //     console.log("milsa")
-
-// // }
-// // else {
-// //     console.log("milani")
-// // // }
-
-// // let check = 10;
-// // if(check !== "10") {
-// //     console.log("milsa")
-
-// // }
-// // else {
-// //     console.log("milani")
-// // }
-
-
-
-// // let check = 20;
-// // if(check > "20") {
-// //     console.log("milsa")
-
-// // }
-
-// // else if(check > 10) {
-// //     console.log("10 thaka boro");
-// // }
 
 
 
 
+// let myArr = [
+//    "azim",
+//    12234,
+//    undefined,
+//    null,
+//    [1,2,3,5,6,],
+//    function(){},
+//    {
+//     name: "name",
 
-// // else {
-// //     console.log("milani")
-
-
-// // }
-
-
-// // let check = 20;
-// // if(check <= "20") {
-// //     console.log("milsa")
-
-// // }
-
-// // else {
-// //     console.log("mila ni");
-    
-// // }
-
-
-// // let check = 20;
-
-// // check > 20 ? console.log("20 thaka boro") : console.log("mila ni");
-
-
-// // // console.log("abdul" + " "  + "azim");
-
-// // let one = "hello"
-
-// // one += "world"
-
-// // // console.log(one);
-
-// // let studentName = "tamim";
-// // let studentAge = 28; 
-
-// // if(studentName === "tamim" || studentAge=== 18) {
-// //         console.log("yes");
-        
-// // }
-
-// // let test1 = 10;
-
-// // if(!test1 == 10) {
-// //     console.log("milsa");
-    
-// // // }
-
-// // if(!0) {
-// //     console.log("ami sotto badi");
-    
-// // // }
-
-
-
-// // let test1 = 10;
-
-// // if(!test1 == 8) {
-// //     console.log("yes");
-    
-// // }
-
-// // window.alert("hi kamon?")
-
-// // let a = 10;
-
-// // let output = "";
-
-// // function(a = 10) {
-// //     output = "this is ten";
-// // }
-// // else {
-// //     output = "this is empty value";
-
-// //     console.log("output");
-    
-// // }
-
-// function test() {
-
-//     let a = 10;
-//     let output = "";
-
-//     if(a = 10) {
-//         output = "this is ten";
-
-//     }
-//     else {
-//         output = "this is empty valu";
-
-//     }
-//     console.log(output);
-    
-
-// }
-// test()
-
-
-// // let myArr = [ "tamim", "maruf", "azim"];
-
-// let myInfo = [
-//     "azim",
-//     20,
-//    "bangaladesh",
-//    "islam",
-//    "01893331201",
-//    "dhaka"
+//    }
 
 
 // ];
+// // console.log(myArr);
 
-let myInfoObg = {
-    name: "azim",
-    eag: 20,
-    cunty: "bangaladesh",
-    realigon: "islam",
-    capital: "dhaka",
-    phonNumbar: "01893331201"
+// let myObg = {
+
+//   fName: "tamim",
+//   lName: "alamin",
+//   fullName: function() {
+//     console.log(this.fName + " " + myObg.lName);
+    
+//   },
+//   skill: ["javascript", "html", "css", "php"]
+// }
+
+// // console.log(myObg);
+// // console.log(myObg.fName);
+
+// myObg.fullName();
+
+
+// function myFun(fName, lName) {
+
+//     console.log(fName + " " + lName);
+    
+
+// // }
+// // // myFun("tamim", "alamin");
+
+// // function anaFn() {
+// //     let a = 10;
+// //     let b = 20;
+// //     let output = a + b;
+
+// //     // console.log(output);
+// //     let authuser = true;
+
+// //     return true;
+    
+
+// // }
+
+// // console.log(anaFn());
+
+// // document.write(anaFn());
+
+
+// // // anaFn()
+// let fName = "tamim";
+
+// let lName = "alamin";
+
+
+// // let student = {
+// //   // fName: fName,
+// //   // lName: lName
+// //    fName,
+// //    lName,
+// //    email: function(emailpropaty) {
+// //        console.log(emailpropaty);
+       
+//    }
+
+// }
+
+// // console.log(student);
+
+// // student.email('email@email.com');
+
+
+// function test2(prop) {
+
+
+//   console.log(prop);
+  
+
+// }
+
+// test2('zihad');
+
+// test2("01717420122");
+
+// // test2("hello world");
+
+
+// function test(fName, lName, age) {
+
+
+//   let studentName = fName + " " + lName;
+
+//   let studentStutas = "";
+
+
+//   if(age >= 18) {
+//     studentStutas = "tumi boro hoya gaso";
+//   }
+//   else {
+//     studentStutas = "tumi akhono soto";
+//   }
+
+//   let relust = "hello" + " " + studentName + " " + studentStutas;
+
+
+// //   console.log(relust);
+
+
+//   return relust;
+  
+
+
+
+
+
+  
+  
+
+
+// }
+
+// // test("tamim","azim", 10);
+
+// //  let mr = test("tamim","azim", 10);
+
+// //  console.log(mr);
+
+// let a;
+
+// console.log(a);
+
+
+function text(fName, lName, age) {
+  let a = fName + " " + lName;
+
+  let b = "";
+
+  if(age > 18) {
+    b = "tumi boro";
+
+    
+  }
+
+  else {
+    b = "tumi soto"
+
+  }
+
+  let r = "hello" + 
 }
 
-// console.log(myInfo);
-console.log(myInfoObg.realigon);
 
 
 
+
+
+
+
+ 
+
+ 
