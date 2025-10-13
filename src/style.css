@@ -37,6 +37,48 @@
         }
      
     }
+    .menu-li {
+        @apply  flex px-[12px] py-[12px] hover:bg-custom rounded-[7px];
+
+        svg {
+            @apply fill-body;
+        }
+
+        span {
+            @apply ml-[8px] text-body;
+        }
+    }
+
+    .menu-li-activ {
+        @apply bg-custom flex px-[12px] py-[12px] rounded-[7px] mb-[10px];
+
+        svg {
+            @apply fill-white;
+        }
+
+        span {
+            @apply ml-[8px] text-white
+        }
+    }
+    .food {
+        @apply bg-white rounded-xl p-3 flex items-center justify-center flex-col cursor-pointer;
+
+        img {
+            @apply w-[56px];
+        }
+
+        span {
+            @apply text-[16px] font-[500] pt-1.5 block;
+        }
+    }
+
+    .food-activ {
+        @apply border-2 border-amber-300;
+
+        span {
+            @apply text-custom;
+        }
+    }
 }
 
 @layer utilities {
