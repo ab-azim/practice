@@ -26,7 +26,7 @@
 // function test(a, b,...p) {
 
 //     console.log(a, b, p);
-    
+
 
 // }
 
@@ -97,38 +97,11 @@
 // console.log(test(20));
 
 
-let count = 0;
-
-let countDiv = document.getElementById('count-div');
-let incrementBtn = document.getElementById('increment');
-let decrementBtn = document.getElementById('decrement');
-
-
-
-let increment = () => {
-    countDiv.innerHTML = ++count
-}
-
-
-let decrement = () => {
-    if(count == 0){
-        return
-      
-    }
-    countDiv.innerHTML = --count  
-    
-}
-
-incrementBtn.addEventListener('click', increment);
-
-decrementBtn.addEventListener('click', decrement);
-
-let content = document.getElementById('content');
 
 // content.style.display = 'none'
 
 
-let ff = document.getElementById('toggler');
+// let ff = document.getElementById('toggler');
 // ff.addEventListener('click', () => {
 
 //         if(content.style.display == 'none') {
@@ -139,26 +112,144 @@ let ff = document.getElementById('toggler');
 //         else {
 //            content.style.display = 'none' 
 //         }
-    
+
 
 //     // console.log(content.style.display);
-    
+
 // })
 
-ff.addEventListener('click', () => {
+// ff.addEventListener('click', () => {
 
-    let classLi = content.classList.contains('hidden')
+//     let classLi = content.classList.contains('hidden')
 
-    if(classLi == true) {
- content.classList.remove('hidden')
+//     if(classLi == true) {
+//  content.classList.remove('hidden')
 
-    }
-    else {
-         content.classList.add('hidden')
-    }
-    
+//     }
+//     else {
+//          content.classList.add('hidden')
+//     }
 
 
-    
-})
+
+
+// })
+
+
+// function counter() {
+
+//     let count = 0;
+
+//     let countDiv = document.getElementById('count-div');
+//     let incrementBtn = document.getElementById('increment');
+//     let decrementBtn = document.getElementById('decrement');
+
+
+
+//     let increment = () => {
+//         countDiv.innerHTML = ++count
+//     }
+
+//     let decrement = () => {
+//         if (count == 0) {
+//             return
+
+//         }
+//         countDiv.innerHTML = --count
+
+//     }
+
+//     incrementBtn.addEventListener('click', increment);
+
+//     decrementBtn.addEventListener('click', decrement);
+
+//     let content = document.getElementById('content');
+// }
+
+// function counter2() {
+
+//     let count = 0;
+
+//     let countDiv = document.getElementById('count-div2');
+//     let incrementBtn = document.getElementById('increment2');
+//     let decrementBtn = document.getElementById('decrement2');
+
+
+
+//     let increment = () => {
+//         countDiv.innerHTML = ++count
+//     }
+
+//     let decrement = () => {
+//         if (count == 0) {
+//             return
+
+//         }
+//         countDiv.innerHTML = --count
+
+//     }
+
+//     incrementBtn.addEventListener('click', increment);
+
+//     decrementBtn.addEventListener('click', decrement);
+
+//     let content = document.getElementById('content');
+// }
+
+// function counter3 () {
+
+//     let count = 0;
+
+//     let countDiv = document.getElementById('count-div3');
+//     let incrementBtn = document.getElementById('increment3');
+//     let decrementBtn = document.getElementById('decrement3');
+
+
+
+//     let increment = () => {
+//         countDiv.innerHTML = ++count
+//     }
+
+//     let decrement = () => {
+//         if (count == 0) {
+//             return
+//         }
+//         countDiv.innerHTML = --count
+
+//     }
+
+//     incrementBtn.addEventListener('click', increment);
+
+//     decrementBtn.addEventListener('click', decrement);
+
+//     let content = document.getElementById('content');
+// }
+
+
+
+// counter()
+
+// counter2()
+
+// counter3()
+
+
+let root = document.getElementById('root');
+
+let newArr = [];
+
+for (let i = 0; i < 10000; i++) {
+
+    newArr.push(`<span class="block">item no: ${i}<span/>`)
+
+    // root.innerHTML += `<span class="block">item no: ${i}<span/>`
+
+};
+
+root.innerHTML = newArr.join("");
+
+console.log(newArr);
+
+
+
 
