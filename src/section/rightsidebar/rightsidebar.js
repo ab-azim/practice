@@ -1,0 +1,1 @@
+let right = 'this is right side';
