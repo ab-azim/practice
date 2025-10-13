@@ -1,6 +1,6 @@
 import foodCategory from "../../components/foodCategory";
 import { foodCategoryListItems } from "../../../data/data";
-import { modalbar } from "../../components/modal";
+// import { modalbar } from "../../components/modal";
 
 
 let categoryHeader =  `<h2 class="text-4 font-[500] py-3">Explore Categories </h2>`;
@@ -16,38 +16,38 @@ let categoryParentElements=`
 
         //  add modal
 
-let modalsection = document.getElementById("modalsection");
+// let modalsection = document.getElementById("modalsection");
 
-// let foodcartsection = document.querySelectorAll(" foodcatitem");
-// modalsection.innerHTML = modalbar();
+// // let foodcartsection = document.querySelectorAll(" foodcatitem");
+// // modalsection.innerHTML = modalbar();
 
-let food = document.getElementById("food");
+// let food = document.getElementById("food");
 
-food.addEventListener("click",function(event){
+// food.addEventListener("click",function(event){
 
-    let classnamechak = event.target.classList.contains('foodcatitem');
-    if(classnamechak == true) {
-        // console.log(classnamechak );
-        modalsection.innerHTML = modalbar();
-    }
+//     let classnamechak = event.target.classList.contains('foodcatitem');
+//     if(classnamechak == true) {
+//         // console.log(classnamechak );
+//         modalsection.innerHTML = modalbar();
+//     }
     
     
-})
+// })
 
 // console.log(food); 
 
 // remove modal
 
-modalsection.addEventListener("click", function(event){
+// modalsection.addEventListener("click", function(event){
 
-     let classnamechak = event.target.classList.contains('hamidul');
+//      let classnamechak = event.target.classList.contains('hamidul');
 
-     if(classnamechak == true) {
-         modalsection.innerHTML ="";
-     }
+//      if(classnamechak == true) {
+//          modalsection.innerHTML ="";
+//      }
 
-    // console.log(classnamechak );
-})
+//     // console.log(classnamechak );
+// })
 
 
 

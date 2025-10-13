@@ -4,7 +4,7 @@ function fooditems(foodobg) {
 
     return `      <div class="bg-white rounded-lg overflow-hidden ">
             <div class="relative">
-              <img class="w-full h-[120px] cursor-pointer foodcatitem" src="public/images/foods/${foodobg.image_url}" alt="food">
+              <img data-item_id="${foodobg.id}" class="w-full h-[120px] cursor-pointer foodcatitem" src="public/images/foods/${foodobg.image_url}" alt="food">
               <img class="absolute top-2 right-2 cursor-pointer" src="public/images/love-unactive.svg" alt="icon">
             </div>
             <div class="flex justify-between items-center px-2 pt-2">
