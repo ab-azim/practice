@@ -1,92 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-
 @import "tailwindcss";
-
 
 @theme {
     --color-custom: #F8B602;
-    --color-body: #9A999A;
 }
+
 
 @layer base {
     body {
-        background-color: #F2F2F2;
+        background: #F2F2F2;
         font-family: "Inter", sans-serif;
     }
-
 }
-
-@layer components {
-    .btn-primary {
-
-         /* @apply  bg-amber-700 text-white rounded-2xl p-3 inline-block; */
-
-
-        background-color: aqua;
-        color: pink;
-        border-radius: 8px;
-        padding: 15px 25px;
-        display: inline-block;
-        margin-left: 15px;
-        margin-top: 15px;
-
-        &:hover {
-            background-color: blue;
-            color: red;
-        }
-     
-    }
-    .menu-li {
-        @apply  flex px-[12px] py-[12px] hover:bg-custom rounded-[7px];
-
-        svg {
-            @apply fill-body;
-        }
-
-        span {
-            @apply ml-[8px] text-body;
-        }
-    }
-
-    .menu-li-activ {
-        @apply bg-custom flex px-[12px] py-[12px] rounded-[7px] mb-[10px];
-
-        svg {
-            @apply fill-white;
-        }
-
-        span {
-            @apply ml-[8px] text-white
-        }
-    }
-    .food {
-        @apply bg-white rounded-xl p-3 flex items-center justify-center flex-col cursor-pointer;
-
-        img {
-            @apply w-[56px];
-        }
-
-        span {
-            @apply text-[16px] font-[500] pt-1.5 block;
-        }
-    }
-
-    .food-activ {
-        @apply border-2 border-amber-300;
-
-        span {
-            @apply text-custom;
-        }
-    }
-}
-
-@layer utilities {
-    .azim {
-        text-decoration: underline;
-        font-style: italic;
-    }
-}
-
-
-  
