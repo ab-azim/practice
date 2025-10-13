@@ -44,3 +44,9 @@ a {
 .justify-cen {
     justify-content: center;
 }
+.d-block {
+    display: inline-block;
+}
+.text-aling {
+    text-align: center;
+}

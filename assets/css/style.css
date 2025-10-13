@@ -23,6 +23,7 @@ body {
       color: var(--body-color);
       font-weight: var(--font-normal);
       
+      
 }
 .text-body {
     color: var(--body-color);
@@ -189,3 +190,140 @@ h4 {
         }
     }
 }
+
+        /* discover start */
+        /* discover end */
+
+.discover {
+    margin-bottom: 100px;
+    background-color: #F5F9FF;
+    padding: 50px 0;
+
+    .container-10 {
+        width: 940px;
+        margin: 0 auto;
+    }
+
+    h2 {
+        text-align: center;
+        font-size: 36px;
+        font-weight: var(--font-bold);
+        color: var(--tital-cilor);
+        margin-bottom: 35px;
+
+
+        span {
+            color: var(--primary-color);
+        }
+    }
+    .item {
+        width: calc((100% / 3) - 60px / 3 );
+        background-color: #fff;
+        border-radius: 10px;
+
+        &:hover {
+            box-shadow: 0px 0px 35px var(--primary-color);
+        }
+
+
+
+        
+        .image { 
+              position: relative;
+              
+            img {
+                width: 100%;
+              
+
+            }
+            p {
+                position: absolute;
+                top: 10px;
+                right: 10px;
+                z-index: 10;
+                background-color: rgba(255, 255, 255, 0.541);
+                padding: 3px;
+                border-radius: 5px;
+                color: #000000b0;
+                font-weight: var(--font-bold);
+            }
+
+    
+      }
+
+      .item-content {
+        padding: 15px;
+
+        h4 {
+            font-size: 22px;
+            margin-bottom: 7px;
+        }
+        .row-item {
+            margin-bottom: 10px;
+            span {
+                color: var(--body-color);
+            }
+            p {
+                color: var(--primary-color);
+            
+
+                i {
+
+                    margin-right: 4px;
+                }
+            }
+        }
+        .pog {
+            margin-bottom: 12px;
+            height: 10px;
+            width: 100%;
+            display: inline-block;
+            background-color: #F5F9FF;
+            border-radius: 10px;
+            position: relative;
+        }
+        .pog::before {
+            content: "";
+            height: 100%;
+            width: 70%;
+            background-color: var(--primary-color);
+            top: 0;
+            left: 0;
+            position: absolute;
+            border-radius: 10px;
+            z-index: 10;
+        }
+        .minul {
+            p {
+                color: black;
+                font-weight: var(--font-bold);
+            }
+        }
+        .discover-btn {
+
+            margin-top: 22px;
+
+            a {
+                background-color: #FFFFFF;
+                color: var(--primary-color);
+                border: 1px solid #D2D9E8;
+                
+
+                &:hover {
+                    color: #fff;
+                    background-color: var(--primary-color);
+                    border: none;
+                }
+            }
+        }
+      }
+
+
+}
+.last-btn {
+    margin-top: 35px;
+    
+}
+}
+
+
