@@ -1,72 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Loop Practice — Balloons</title>
-<style>
-  :root{--card: rgba(255,255,255,0.92);--txt:#222}
-  html,body{height:100%;margin:0;font-family:Inter, Arial, sans-serif;background:linear-gradient(#a6e0ff,#dff6ff);}
-  canvas{position:fixed;inset:0;z-index:0}
-  .container{position:relative;z-index:2;display:flex;gap:20px;align-items:flex-start;max-width:900px;margin:28px auto;padding:18px;background:var(--card);border-radius:12px;box-shadow:0 8px 30px rgba(0,0,0,0.08);}
-  .panel{flex:0 0 250px;}
-  h1{margin:0 0 10px;font-size:18px;color:var(--txt)}
-  h2{margin:14px 0 8px;font-size:14px;color:#444}
-  .btn{display:block;width:100%;text-align:left;padding:10px 12px;margin:6px 0;border-radius:8px;border:1px solid #e6eef6;background:#fff;cursor:pointer;font-weight:600}
-  pre{flex:1;background:#f7fbff;border-radius:8px;padding:12px;color:#0b2b3a;white-space:pre-wrap;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, 'Courier New', monospace}
-  .small{font-size:13px;color:#666;margin-top:6px}
-  @media (max-width:700px){.container{flex-direction:column;}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yellow Cafe</title>
+  <link rel="stylesheet" href="src/style.css">
+
+  <link rel="shortcut icon" href="public/images/favicon.png" type="image/png">
 </head>
 <body>
-<canvas id="bg"></canvas>
-<div class="container">
-  <div class="panel">
-    <h1>Loop Practice</h1>
-    <div class="small">Background: simple floating balloons</div>
-    <h2>General loops</h2>
-    <button class="btn" onclick="show('for')">for</button>
-    <button class="btn" onclick="show('while')">while</button>
-    <button class="btn" onclick="show('doWhile')">do...while</button>
-    <button class="btn" onclick="show('forIn')">for...in (object)</button>
-    <button class="btn" onclick="show('forOf')">for...of (iterable)</button>
-    <h2>Array loops / methods</h2>
-    <button class="btn" onclick="show('forEach')">forEach()</button>
-    <button class="btn" onclick="show('map')">map()</button>
-    <button class="btn" onclick="show('filter')">filter()</button>
-    <button class="btn" onclick="show('reduce')">reduce()</button>
-    <button class="btn" onclick="show('some')">some()</button>
-    <button class="btn" onclick="show('every')">every()</button>
+
+  <!-- Menu start -->
+  <div class="w-[235px] bg-white h-screen p-[20px] fixed left-0 top-0" id="leftSidebar">
+    
   </div>
-  <pre id="out">Click any button to view syntax & short example here.</pre>
-</div>
+  <!-- Menu end -->
 
-<script>
-const examples = {
-  for: `// for — when you know iteration count\nfor (let i = 0; i < 5; i++) {\n  console.log(i); // 0..4\n}`,
-  while: `// while — repeat until condition false\nlet i = 0;\nwhile (i < 5) {\n  console.log(i);\n  i++;\n}`,
-  doWhile: `// do...while — runs at least once\nlet i = 0;\ndo {\n  console.log(i);\n  i++;\n} while (i < 3);`,
-  forIn: `// for...in — loop object keys\nconst obj = {a: 1, b: 2};\nfor (const key in obj) {\n  console.log(key, obj[key]);\n}`,
-  forOf: `// for...of — loop iterable values\nconst arr = ['A','B','C'];\nfor (const val of arr) {\n  console.log(val);\n}`,
-  forEach: `// forEach — run function for each element\nconst nums = [1,2,3];\nnums.forEach((v, i) => console.log(i, v));`,
-  map: `// map — returns new array (transformed)\nconst nums = [1,2,3];\nconst doubled = nums.map(n => n * 2);\nconsole.log(doubled); // [2,4,6]`,
-  filter: `// filter — returns elements that pass test\nconst nums = [1,2,3,4];\nconst evens = nums.filter(n => n % 2 === 0);\nconsole.log(evens); // [2,4]`,
-  reduce: `// reduce — combine array to single value\nconst nums = [1,2,3,4];\nconst sum = nums.reduce((acc, n) => acc + n, 0);\nconsole.log(sum); // 10`,
-  some: `// some — at least one element passes test\nconst nums = [1,2,3];\nconsole.log(nums.some(n => n > 2)); // true`,
-  every: `// every — all elements pass test\nconst nums = [1,2,3];\nconsole.log(nums.every(n => n > 0)); // true`
-};
+  <div class=" fixed left-[255px] top-0">
+    <!-- Header start -->
+     <div id="headerSection" class="w-[calc(100vw-255px)] flex justify-between items-center h-[70px] pr-[20px]">
 
-function show(key){document.getElementById('out').textContent = examples[key] || 'No example';}
+     </div>
+    <!-- Header end -->
 
-const canvas = document.getElementById('bg');
-const ctx = canvas.getContext('2d');
-let w = canvas.width = innerWidth;
-let h = canvas.height = innerHeight;
-window.addEventListener('resize', ()=>{w=canvas.width=innerWidth; h=canvas.height=innerHeight});
-class Balloon{constructor(){this.reset()}reset(){this.x = Math.random()*w; this.y = h + (20+Math.random()*200); this.r = 14 + Math.random()*26; this.speed = 0.3 + Math.random()*1.2; this.hue = Math.floor(Math.random()*360);}update(){this.y -= this.speed; if(this.y + this.r < -10) this.reset();}draw(){ctx.beginPath(); ctx.ellipse(this.x, this.y, this.r*0.9, this.r, 0, 0, Math.PI*2); ctx.fillStyle = `hsl(${this.hue} 75% 60%)`; ctx.fill(); ctx.closePath(); ctx.beginPath(); ctx.moveTo(this.x, this.y + this.r); ctx.lineTo(this.x, this.y + this.r + 20); ctx.strokeStyle = 'rgba(0,0,0,0.08)'; ctx.stroke(); ctx.closePath();}}
-const B = [];for(let i=0;i<10;i++) B.push(new Balloon());
-(function loop(){ctx.clearRect(0,0,w,h); B.forEach(b=>{b.update(); b.draw()}); requestAnimationFrame(loop);})();
-</script>
-<script src="custom .js"></script>
+    <!-- Body start -->
+    <div class="flex">
+      <!-- Left-side start -->
+      <div class="w-[calc(100vw-555px)] overflow-y-scroll scrollbar-none h-[calc(100vh-70px)]">
+        <!-- Banner start -->
+        <div id="bannerSection" class="rounded-xl overflow-hidden">
+        
+        </div>
+        <!-- Banner end -->
+
+        <!-- Food category start -->
+       
+        <!-- Food category end -->
+         <div id="foodCategorySection"></div>
+        <!-- Food carts start -->
+          <div id="food"></div>
+        <!-- Food carts end -->
+      </div>
+
+      <!-- Left-side end -->
+
+      <!-- Right-side start -->
+      <div class="w-[260px] mx-[20px] bg-white rounded-[15px] relative" id="cart-ariya">
+        
+      </div>
+      <!-- Right-side end -->
+      
+    </div>
+    <!-- Body end -->
+  </div>
+
+  <div id="modalsection"></div>
+
+
+
+
+  <script type="module" src="src/main.js"></script>
 </body>
 </html>
