@@ -1,53 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>class-26</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yellow cafe</title>
+  <link rel="stylesheet" href="src/style.css">
+
+  <link rel="shortcut icon" href="public/images/faveicon.png" type="image/png">
 </head>
 <body>
-<!-- 
-    <div class="w-[1140px] mx-auto flex flex-wrap mb-[50px]">
-        <div class="bg-red-500 flex-1/4">
-            <h2 class="text-center">item one</h2>
-        </div>
-        <div class="bg-green-500 flex-1/4">
-            <h2 class="text-center">item two</h2>
-        </div>
-        <div class="bg-blue-500 flex-1/4">
-            <h2 class="text-center">item three</h2>
-        </div>
-        <div class="bg-yellow-500 flex-1/4">
-            <h2 class="text-center">item four</h2>
-        </div>
-    </div> -->
 
-    
-    <div class="lg:w-[1140px] md:w-[670px] mx-auto grid lg:grid-cols-4 md:grid-cols-2 mb-[50px]">
-        <div class="bg-[url(../image/bg.png)]">
-            <h2 class="text-center text-[26px]">item one</h2>
-        </div>
-        <div class="bg-[#706fd3]">
-            <h2 class="text-center text-[26px]">item two</h2>
-        </div>
-        <div class="bg-[#34ace0]">
-            <h2 class="text-center text-[26px]">item three</h2>
-        </div>
-        <div class="bg-[#33d9b2]">
-            <h2 class="text-center text-[26px]">item four</h2>
-        </div>
+    <div class="w-[235px] bg-white h-screen p-[20px] fixed left-0 top-0">
+      <div class="h-[50px] flex items-center">
+        <a href="#"><img src="public/images/logo.png" alt="logo"></a>
+      </div>
+      <nav class="mt-[15px]">
+        <ul>
+          <li>
+            <a href="#" class="bg-custom flex px-[12px] py-[12px] rounded-[7px]">
+              <img src="public/images/azim.svg" alt="pick">
+              <span class="ml-[8px] text-white">Food Carts</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+       <nav class="mt-[15px]">
+        <ul>
+          <li>
+            <a href="#" class=" flex px-[12px] py-[12px] rounded-[7px]">
+              <img src="public/images/or.svg" alt="pick">
+              <span class="ml-[8px] text-body">Orders</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+       <nav class="mt-[px]">
+        <ul>
+          <li>
+            <a href="#" class="flex px-[12px] py-[12px] rounded-[7px]">
+              <img src="public/images/fv.svg" alt="pick">
+              <span class="ml-[8px] text-body">Favorites</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="bg-custom h-[85px] rounded-[7px] absolute bottom-[0px] w-[calc(100%-40px)]">
+          
+              <p class="flex items-center justify-center pt-[20px] text-white font-[700] text-[20px]">2 Orders</p>
+            <span class="flex justify-center text-white">in queue</span>
+          
+      </div>
     </div>
 
-            <!-- nav bar -->
+
+
+
+
+  
+    <div class="fixed left-[300px] top-[50px]">
+      <h4 id="texth4">Lorem ipsum dolor sit amet.</h4>
+    </div>
+
+ 
+
+
+ 
+      
 
   
 
-
-    
-
-
-
-    <script src="assets/js/custom.js"></script>
+  <script src="src/main.js"></script>
 </body>
 </html>
