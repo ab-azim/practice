@@ -50,3 +50,6 @@ a {
 .text-aling {
     text-align: center;
 }
+.d-inline {
+    display: block;
+}
