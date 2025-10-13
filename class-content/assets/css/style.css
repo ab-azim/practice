@@ -181,7 +181,7 @@ h4 {
         gap: 23px;
     }
     .box {
-        width: calc(90% / 5);
+        width: calc((100% / 5) - 23px);
         box-sizing: border-box;
           border: 1px solid #E5EDFF;
         border-radius: 8px;
