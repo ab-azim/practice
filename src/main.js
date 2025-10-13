@@ -1,187 +1,164 @@
-// function one() {
-//     console.log('this is me');
+// let arr = ['apple', 'banana', 'mango', 'papa'];
+
+// // let a = arr[0];
+
+// // let b = arr[1];
+
+// // let [gg, l, ... c] = arr;
+// // console.log(gg, l, c);
+
+// let pArr = [2, 3, 4, 5];
+
+// let [, , a] = pArr;
+
+// // console.log(a);
+
+
+// let arr1 = [1, 2, 3 , 4, 5];
+
+// let arr2 = [10, 11, 12, 13];
+
+
+// let arr3 = arr1.push(...arr2);
+
+// // console.log(arr1);
+
+// function test(a, b,...p) {
+
+//     console.log(a, b, p);
     
-// }
-// one();
 
-// let one = function() {
-
-//     console.log('this is one');
-    
-// }
-// console.log(one);
-
-// let one = () => {
-
-//     console.log('this is one');
-    
-// }
-
-// one();
-
-// let three = () => 'this is three';
-
-
-
-// console.log(three());
-
-
-
-// function azim(i) {
-
-//     console.log('this is azim' + i);
-    
 // }
 
-// setTimeout(azim, 2000,+ " " + "miraz");
+// // test(1, 2, 3, 4, 5)
 
-// setTimeout(() => {
-//     console.log('this is form set time out');
-    
-// },2000);
 
-// let item = 1;
+// let myObj = {
 
-// setInterval(() => {
-//     console.log(item++);
-    
-// }, 1000)
+//     name: 'azim',
 
-let outPut = undefined;
+//     gmail: 'tamim@gmail.com',
 
-let f1 = (callback) => {
+//     add: 'dhaka',
 
-    console.log('hello form f1');
-     callback()
+//     age: 20
 
-}     
-let f2 = (callback) => {
-    
-    setTimeout(() => {
-    
-    outPut = [1,2,3]
-    console.log(outPut);
-      callback()
-     
-    }, 2000)
-   
+// }
+
+
+// let {name, gmail} = myObj;
+
+// console.log(name, gmail);
+
+// let a = 100;
+
+// let b = a;
+
+// b = 200;
+
+// console.log(a, b);
+
+
+// let c = {
+
+//     name: 'azim',
+
+//     age: 20
+// };
+
+
+
+// let d = c;
+// d.name = 'arafat' 
+
+// console.log(c, d);
+
+
+// function abc(a,b) {
+
+//     return a + b;
+
+// }
+
+// console.log(10, 20);
+
+
+
+// function ab (a) {
+
+//     return function  (b) {
+
+//         return a + b
+//     }
+// }
+
+// let test = ab(10)
+
+// console.log(test(20));
+
+
+let count = 0;
+
+let countDiv = document.getElementById('count-div');
+let incrementBtn = document.getElementById('increment');
+let decrementBtn = document.getElementById('decrement');
+
+
+
+let increment = () => {
+    countDiv.innerHTML = ++count
+}
+
+
+let decrement = () => {
+    if(count == 0){
+        return
+      
+    }
+    countDiv.innerHTML = --count  
     
 }
-let f3 = () => {
 
-    outPut.map((item) => {
-        console.log(item);
-        
-    })
+incrementBtn.addEventListener('click', increment);
+
+decrementBtn.addEventListener('click', decrement);
+
+let content = document.getElementById('content');
+
+// content.style.display = 'none'
+
+
+let ff = document.getElementById('toggler');
+// ff.addEventListener('click', () => {
+
+//         if(content.style.display == 'none') {
+
+//             content.style.display = 'block'
+//         }
+
+//         else {
+//            content.style.display = 'none' 
+//         }
     
-}
 
-// f1(() => {
-//     f2(() => {
-//         f3()
-        
-//     })
+//     // console.log(content.style.display);
     
-// });
-// f2();
-// f3();
-let text = 100;
+// })
 
-let p1 = () => {
-    return new Promise((resolve) => {
-        console.log('this is promise one');
-        resolve()
-    })
-}
+ff.addEventListener('click', () => {
 
-let p2 = () => {
+    let classLi = content.classList.contains('hidden')
 
-    return new Promise((resolve) => {
-     
-        setTimeout(()=> {
-            console.log('this is promise two');
-            resolve()
-            
-        }, 1000)
-    })
-}
-let p3 = () => {
-    return new Promise((resolve) => {
-        console.log('this is promise three');
-        resolve()
-    })
-}
-
-
-// p1()
-// .then(()=> 
-//     p2()
-// )
-// .then(()=> 
-//     p3()
-// )
-
-let ff1 =  () => {
-
-    console.log('this is form ff1');
-    
-};
-
-let ff2 = () => {
-
-    return new Promise((resolve)=> {
-        setTimeout(() => {
-        console.log('this is form ff2');
-        resolve()
-        
-    }, 2000)
-     
-    })
-    
-};
-
-let ff3 =  () => {
-
-    console.log('this is form ff3');
-    
-};
-
-
-
-let outPut2 = async () => {
-
-        try {
-             ff1();
-        await ff2();
-         ff3();
-        }
-        catch(error)
-         {
-         console.log(error);
-         
-        }
+    if(classLi == true) {
+ content.classList.remove('hidden')
 
     }
-
-// outPut2();
-
-let myBlogePost = fetch('https://jsonplaceholder.typicode.com/posts')
-
-.then((inf) =>  inf.json())
-
-.then((data) => console.log(data))
-
-
-  
+    else {
+         content.classList.add('hidden')
+    }
     
 
 
-
-
-
-
-
-
-
-
+    
+})
 
