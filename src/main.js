@@ -36,20 +36,79 @@
 // function afterclick() {
 //     console.log("count is:" + count++);
     
+// // }
+
+// let g = document.querySelector("#my")
+
+// g.addEventListener("click", text)
+
+// let count = 1;
+
+
+// function text() {
+//     console.log("click is:" + count++ );
+    
 // }
 
-let g = document.querySelector("#my")
 
-g.addEventListener("click", text)
+// let Myh1 = document.getElementsByTagName('h1');
 
-let count = 1;
+// Myh1[0].addEventListener("click", afterclick);
+// let count = 1;
 
 
-function text() {
-    console.log("click is:" + count++ );
+// function afterclick() {
+//     console.log("click is:" + count++);
+    
+// }
+
+// console.log(Myh1);
+
+// let MyObg = {
+//     name: "azim",
+//     wems: function() {
+//         console.log("hello" + " " + MyObg.name);
+//         },
+
+
+//     skils: ['html','js','css']
+// }
+// console.log(MyObg.skils);
+
+// console.log(MyObg.wems);
+// MyObg.wems()
+// console.log(MyObg.wems);
+
+
+// let a = function() {
+//     console.log('this is var');
+    
+// }
+// a()
+
+// let arr = [1, 2, 3, 4];
+// arr.push(100);
+
+// console.log(arr);
+
+// for(let i = 0; i < 10; i = i + 1){
+
+//     console.log('HALLO every one' + i);
+// }
+
+
+// for(let i = 0; i < 10; i = i + 1) {
+//     console.log('Heiio Every One' + i); 
+    
+// }
+
+function text(n) {
+   console.log('This Is Text no:' + n);
     
 }
 
 
+for(let i = 10; i < 30; i++) {
 
-
+    text(i)
+}
