@@ -26,17 +26,17 @@ let foodCategoryListItems = [
     },
     {
         id: 2,
-        img: 'cold-drink.png',
+        img: 'pizza.png',
         title: "Pizza",
     },
     {
         id: 3,
-        img: 'juice.png',
-        title: "Cold Drink      ",
+        img: 'cold-drink.png',
+        title: "Cold Drink",
     },
     {
         id: 4,
-        img: 'pizza.png',
+        img: 'juice.png',
         title: "Juice",
     },
     {
@@ -45,6 +45,7 @@ let foodCategoryListItems = [
         title: "Tea",
     }
 ];
+
 
 let foodCartItems = [
     {

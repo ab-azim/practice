@@ -16,10 +16,7 @@ let foodsection = `  <div class="grid grid-cols-4 gap-4 mb-[100px]">
 
                 ${bar.join("")}
 
-
-
                 </div>`;
-
 
 
 let food = document.getElementById("food");
@@ -28,7 +25,6 @@ let cartAriya = document.getElementById("cart-ariya");
 cartAriya.innerHTML = emptyElimants
 
  let cartItems = [];
-
 
 
 // modalstart
@@ -58,14 +54,13 @@ food.addEventListener("click", function(event) {
 
    
 
-
     if(addBtn == true) {
         // console.log('yes');
     let itemId = event.target.getAttribute('data-id')
 
     // console.log(itemId);
 
-    let getDataFormDatabas =  foodCartItems.find(function(item){
+    let getDataFormDatabas =  foodCartItems.find(function(item) {
 
         return item.id == itemId;
 
@@ -93,8 +88,6 @@ food.addEventListener("click", function(event) {
   
     // console.log(cartItems);
 
-    
-
     }
 
    
@@ -117,8 +110,22 @@ modalstart.addEventListener("click",function(e) {
 // amni
 
 function showcartitems(cartItems) {
+
+    let totalCartItemPrice = cartItems.reduce(function(total, item){
+
+        return total + item.price;
+
+    }, 0);
+
+    // console.log(totalCartItemPrice);
+    
+    
  
     // console.log(cartItems);
+    let cartItemObj = {
+        items: cartItems,
+        totalPrice: totalCartItemPrice
+    }
 
     if(cartItems.length == 0) {
 
@@ -127,7 +134,7 @@ function showcartitems(cartItems) {
 
     else {
 
-        cartAriya.innerHTML = cartsection(cartItems);
+        cartAriya.innerHTML = cartsection(cartItemObj);
 
     }
     
