@@ -1,19 +1,18 @@
-import React from 'react'
+/* eslint-disable @typescript-eslint/no-explicit-any */
 
-interface ProductListInterface {
+import { Products } from "./data";
+import ProductCart from "./ProductCart";
 
-    children: React.ReactNode;
-}
-
-const ProductList = ({ children }: ProductListInterface) => {
+const ProductList = ({ setCarts }: { setCarts: any }) => {
     return (
-        <div className='grid grid-cols-3 gap-3 bg-amber-200 w-[calc(100%-220px)] ml-[220px]'>
+        <div className="w-[calc(100%-220px)] ml-auto grid grid-cols-5 gap-2 overflow-y-scroll p-2">
 
-            {children}
+
+            {Products.map(Product => <ProductCart key={Product.id} Product={Product} setCarts={setCarts} />)}
+
 
         </div>
-    )
+    );
 }
 
-
-export default ProductList  
+export default ProductList;

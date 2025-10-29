@@ -1,4 +1,5 @@
-export const themMoodHandeler = (mode: string) => {
+
+export const themeModeHandler = (mode: string) => {
 
     localStorage.theme = mode;
 
@@ -8,5 +9,4 @@ export const themMoodHandeler = (mode: string) => {
         localStorage.theme === "dark-theme" ||
         (!("theme" in localStorage) && window.matchMedia("(prefers-color-scheme: dark)").matches),
     );
-
 }

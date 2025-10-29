@@ -1,12 +1,9 @@
-import MainLaout from "./componenta/laout/MainLaout"
+import MainLayout from "./componens/layout/MainLayout";
 
-
-const App = () => {
+function App() {
   return (
-    <>
-      <MainLaout />
-    </>
-  )
+    <MainLayout />
+  );
 }
 
-export default App
+export default App;

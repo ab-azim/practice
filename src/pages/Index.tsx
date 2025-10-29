@@ -1,12 +1,7 @@
-// import ProductList from "../features/product/ProductList"
+import ProductList from "../features/product/ProductList";
 
+function IndexPage() {
+    return (<ProductList />);
+}
 
-// const IndexPage = () => {
-//     return (
-//         <div>
-//             <ProductList />
-//         </div>
-//     )
-// }
-
-// export default IndexPage
+export default IndexPage;
