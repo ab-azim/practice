@@ -2,10 +2,11 @@
 import { IoCloseSharp } from "react-icons/io5";
 import CartList from "./CartList";
 import type { Icart } from "../../interfaces/interface";
+import type { IsetCartsQuantity } from "../../componens/layout/MainLayout";
 
 
 
-function CartPopup({ onClose, carts }: { onClose: () => void; carts: Icart[] }) {
+function CartPopup({ onClose, carts, setCarts }: { onClose: () => void; carts: Icart[], setCarts: IsetCartsQuantity }) {
 
     const isCartExist = carts.length > 0 ? true : false;
     return (
@@ -44,7 +45,7 @@ function CartPopup({ onClose, carts }: { onClose: () => void; carts: Icart[] }) 
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <CartList carts={carts} />
+                                    <CartList setCarts={setCarts} carts={carts} />
 
                                 </tbody>
                             </table>

@@ -1,8 +1,9 @@
 import { MdDeleteForever } from "react-icons/md";
 import type { Icart } from "../../interfaces/interface";
+import type { IsetCartsQuantity } from "../../componens/layout/MainLayout";
 
 
-const CartItem = ({ cart }: { cart: Icart }) => {
+const CartItem = ({ cart, setCarts }: { cart: Icart, setCarts: IsetCartsQuantity }) => {
     return (
         <tr className="odd:bg-white odd:dark:bg-gray-900 even:bg-gray-50 even:dark:bg-gray-800 border-b dark:border-gray-700 border-gray-200">
             <td scope="row" className="px-6 py-4 text-gray-900 whitespace-nowrap dark:text-white">
@@ -12,9 +13,9 @@ const CartItem = ({ cart }: { cart: Icart }) => {
                 {cart.price}
             </td>
             <td className="px-6 py-4">
-                <button type="button" className="cursor-pointer text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-2 py-1.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">+</button>
+                <button onClick={() => setCarts(cart.quantity - 1, cart.id)} type="button" className="cursor-pointer text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-2.5 py-1.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">-</button>
                 {cart.quantity}
-                <button type="button" className="cursor-pointer ml-2 text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-2.5 py-1.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">-</button>
+                <button onClick={() => setCarts(cart.quantity + 1, cart.id)} type="button" className="cursor-pointer ml-2 text-white bg-blue-700 hover:bg-blue-800 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-2 py-1.5 me-2 mb-2 dark:bg-blue-600 dark:hover:bg-blue-700 focus:outline-none dark:focus:ring-blue-800">+</button>
             </td>
             <td className="px-6 py-4">
                 {cart.total()}

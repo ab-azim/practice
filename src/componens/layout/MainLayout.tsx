@@ -6,11 +6,37 @@ import Header from "./Header";
 import LeftSidebar from "./LeftSidebar";
 import type { Icart } from "../../interfaces/interface";
 
+export type IsetCartsQuantity = (prop1: number, id: number) => void;
+
 
 
 function MainLayout() {
 
     const [carts, setCarts] = useState<Icart[]>([]);
+
+    const quantityHandler = (prop: number, id: number) => {
+
+        const isCartExist = carts.find(cart => cart.id === id)
+
+        if (!isCartExist) return
+        if (prop <= 0) return
+
+        const updateCarts = carts.map(cart => {
+
+            if (cart.id === isCartExist.id) {
+                return {
+                    ...cart,
+                    quantity: prop
+                }
+            } else {
+                return cart
+            }
+        })
+
+        setCarts(updateCarts)
+
+
+    }
 
     const handleSetCarts = (cart: Icart) => {
 
@@ -36,14 +62,14 @@ function MainLayout() {
 
 
     }
-    // console.log(carts);
+
 
 
 
 
     return (
         <>
-            <Header carts={carts} />
+            <Header carts={carts} setCarts={quantityHandler} />
             <div className="">
                 <div className="flex relative h-[calc(100vh-100px)]">
                     <LeftSidebar />

@@ -4,8 +4,11 @@ import { useEffect, useState } from "react";
 import { themeModeHandler } from "../../utils/themeModeHandler";
 import CartPopup from "../../features/cart/CartPopup";
 import type { Icart } from "../../interfaces/interface";
+import type { IsetCartsQuantity } from "./MainLayout";
 
-function Header({ carts }: { carts: Icart[] }) {
+
+
+function Header({ carts, setCarts }: { carts: Icart[], setCarts: IsetCartsQuantity }) {
 
     const [theme, setTheme] = useState("light-theme");
 
@@ -45,7 +48,7 @@ function Header({ carts }: { carts: Icart[] }) {
             </header>
 
 
-            {isOpen && <CartPopup carts={carts} onClose={() => setIsOpen(false)} />}
+            {isOpen && <CartPopup setCarts={setCarts} carts={carts} onClose={() => setIsOpen(false)} />}
         </>
     );
 }
