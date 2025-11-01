@@ -1,25 +1,20 @@
-import { useContext, useState } from "react";
-import { TodoContext } from "../../../store/todo/todocontext";
-
-function AddTask({ onAddTask }: { onAddTask: (p1: string) => void }) {
-
-    const [text, setText] = useState('')
-
-    const Data = useContext(TodoContext);
-    console.log(Data);
+import { useState } from "react";
 
 
+function AddTask({ onAddTask }: { onAddTask: (p1: string) => void; }) {
 
+    const [text, setText] = useState('');
 
     const handleClick = () => {
-        onAddTask(text)
+        onAddTask(text);
         setText("");
     }
+
     return (
         <div className="flex w-full mb-5">
             <input
                 value={text}
-                type="email"
+                type="text"
                 onChange={(e) => setText(e.target.value)}
                 id="Email"
                 placeholder="write task"

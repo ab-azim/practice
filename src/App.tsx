@@ -1,17 +1,9 @@
-import TodoList from "./components/layout/todo/TodoList";
-import { TodoContext } from "./store/todo/todocontext";
-import type { TodoStateType } from "./store/todo/todointerface";
+import TodoList from "./components/modules/todo/TodoList";
 
 function App() {
-    const Todos: TodoStateType = [{
-        id: 1,
-        title: "this is me",
-        status: "Done"
-    }]
+
     return (
-        <TodoContext value={Todos}>
-            <TodoList />
-        </TodoContext>
+        <TodoList />
     );
 }
 
