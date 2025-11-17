@@ -10,12 +10,22 @@ const counterSlice = createSlice({
 
         increment: (state, actions) => {
 
-            state.count = state.count + 1
+            console.log(actions);
+
+
+            // state.count = state.count + 1
+
+            state.count = state.count + actions.payload
         },
 
         decrement: (state, actions) => {
 
-            state.count = state.count - 1
+            console.log(actions);
+
+
+            // state.count = state.count - 1
+
+            state.count = state.count - actions.payload
         }
     }
 });
