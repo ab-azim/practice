@@ -1,8 +1,8 @@
-import express, { Router } from "express"
+import express, { Application, Router } from "express"
 
 import { router } from "./route"
 
-const app = express()
+const app: Application = express()
 
 app.use(express.json())
 

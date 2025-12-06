@@ -1,29 +1,41 @@
-import { Router } from "express"
+import { Request, Response, Router } from "express"
+import client from "../../config/mongodb"
+import { ObjectId } from "mongodb";
 
 export const todoRouter = Router()
 
-todoRouter.get('/all-todos', (req, res) => {
+todoRouter.get('/all-todos', async (req: Request, res: Response) => {
 
-    res.json([
-        {
-            "id": 1,
-            "todo": 'This Is dummy Todo'
-        }
-    ])
+    const db = await client.db('todo');
+    const Collection = await db.collection('todo')
+    const todos = await Collection.find({}).toArray();
+
+    res.json(todos)
 })
 
-todoRouter.post("/create-todo", (req, res) => {
+todoRouter.post("/create-todo", async (req: Request, res: Response) => {
 
-    const data = req.body
+    const data = req.body;
+
+    const db = await client.db('todo');
+    const Collection = await db.collection('todo')
+
+    const createdData = await Collection.insertOne(data)
+
+    console.log(createdData);
+
+
 
     res.json(data)
 
 })
 
-todoRouter.post("/delete-todo/:id", (req, res) => {
+todoRouter.post("/delete-todo/:id", async (req: Request, res: Response) => {
 
-    const todoId = req.params;
-
+    const todoId = req.params?.id
+    const db = await client.db('todo');
+    const Collection = await db.collection('todo')
+    await Collection.deleteOne({ _id: new ObjectId(todoId) })
     console.log(todoId);
 
 
@@ -33,13 +45,20 @@ todoRouter.post("/delete-todo/:id", (req, res) => {
 
 })
 
-todoRouter.get('/test', (req, res) => {
 
-    const params = req.query
 
-    console.log(params);
-
+todoRouter.post('/update-todo/:id', async (req: Request, res: Response) => {
+    const todoId = req.params.id;
+    const db = await client.db('todo');
+    const Collection = await db.collection('todo')
+    await Collection.updateOne(
+        { _id: new ObjectId(todoId) },
+        {
+            $set: req.body,
+        }
+    );
     res.json({
-        message: "successfully"
+        message: "item update successfully"
     })
+
 })
