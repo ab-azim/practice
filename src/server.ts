@@ -1,12 +1,12 @@
 import app from "./app"
 
-const port = 3000
+const port = 5000
 
-const bootstrap = async () => {
+const bootstrap = () => {
+
     app.listen(port, () => {
         console.log(`Example app listening on port ${port}`)
     })
-
 }
-
 bootstrap()
+
